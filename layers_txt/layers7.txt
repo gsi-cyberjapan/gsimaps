@@ -6252,6 +6252,17 @@
               "html": "<div class=\"gsi_layerinfo_title\">電子地形図50000の更新情報</div><div class=\"gsi_layerinfo_kaisetu\">電子地形図50000の図郭と提供範囲を表示します。<br>地図上をクリックすると、コード、図名(漢字)、図名(よみ)、発行年月日が表示されます。</div><br><div class=\"gsi_layerinfo_kaisetu\"><a href=\"https://www.gsi.go.jp/chizuhensyu/chizuhensyu41036.html\" target=\"_blank\">電子地形図50000サイト</a></div>"
             },
             {
+              "type": "Layer",
+              "id": "denshichikeizu200000",
+              "title": "電子地形図20万等の更新情報",
+              "url": "https://maps.gsi.go.jp/xyz/denshichikeizu200000/{z}/{x}/{y}.geojson",
+              "cocotile": true,
+              "minZoom": 5,
+              "maxZoom": 13,
+              "maxNativeZoom": 2,
+              "html": "<div class=\"gsi_layerinfo_title\">電子地形図20万等の更新情報</div><div class=\"gsi_layerinfo_kaisetu\">電子地形図20万、数値地図（国土基本情報20万）の図郭と提供範囲を表示します。<br>地図上をクリックすると、代表１次メッシュ、図名、発行年月日、調製年月が表示されます。</div><br><div class=\"gsi_layerinfo_kaisetu\"><a href=\"https://www.gsi.go.jp/kibanjoho/kibanjoho40085.html\" target=\"_blank\">電子地形図20万サイト</a><br><a href=\"https://www.gsi.go.jp/kibanjoho/kibanjoho40082.html\" target=\"_blank\">数値地図（国土基本情報20万）サイト</a></div>"
+            },
+            {
               "type": "LayerGroup",
               "title": "点群データの更新情報",
               "html": "<div class='layer_text'><p>点群データを更新した地域を年月別に表示します。</p></div>",
