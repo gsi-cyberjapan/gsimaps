@@ -266,7 +266,7 @@ GSITEXT.VDPF.CONFIRMTOP = '火山災害発生時の退避のために使用す�
 GSITEXT.VDPF.ATTENTION = '【ご利用上の注意】';
 GSITEXT.VDPF.CONFIRMITEM1 = '本データは、火山防災関連施設の名称、位置等の情報を火山防災避難計画等から収集し、火山防災協議会等の関係機関に確認の上、地図上に表示したものです。個々の施設の状況などについては、関係機関にご確認ください。';
 GSITEXT.VDPF.CONFIRMITEM2 = '本データは、予告なく更新することがあります。ダウンロードして利用する場合などは、最新の情報であるかご確認ください。';
-GSITEXT.VDPF.CONFIRMITEM3 = '整備時期等の違いにより、火山基本図及び火山基本図データに含まれている火山防災関連施設に関する情報と本データの情報が異なる場合があります。';
+GSITEXT.VDPF.CONFIRMITEM3 = '整備時期等の違いにより、火山基本図に含まれている火山防災関連施設に関する情報と本データの情報が異なる場合があります。';
 GSITEXT.VDPF.CONFIRMITEM4 = '同一地点で複数の種別が重複している場合は、地理院地図では、退避壕（シェルター）、退避舎、ヘリ離着陸場、防災避難港の順を優先順位とし、優先順位の低い種別の記号を東側にずらして表示しています。';
 GSITEXT.VDPF.ATTENTIONDATA = '【データについて】';
 GSITEXT.VDPF.DATAITEM1 = '<a href="https://www.gsi.go.jp/bousaichiri/volcano-maps-vdpf-data.html" target="blank">「火山防災関連施設データ」ダウンロードページ</a>';
